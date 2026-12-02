@@ -38,7 +38,7 @@ type CardState = {
 const ratingNames = ["Again", "Hard", "Good", "Easy"] as const;
 type RatingName = (typeof ratingNames)[number];
 
-const ratingMap: Record<RatingName, number> = {
+const ratingMap: Record<RatingName, Exclude<Rating, 0>> = {
   Again: Rating.Again,
   Hard: Rating.Hard,
   Good: Rating.Good,
