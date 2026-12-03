@@ -34,12 +34,8 @@ export async function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
 
   const protectedRoutes = [
-    "/",
-    "/flashcards",
-    "/practice",
-    "/bookmarks",
-    "/progress",
-    "/premium",
+    "/dashboard",
+    "/profile",
     "/account",
   ];
 
@@ -66,7 +62,7 @@ export async function proxy(request: NextRequest) {
     user &&
     (pathname === "/login" || pathname === "/register")
   ) {
-    return NextResponse.redirect(new URL("/", request.url));
+    return NextResponse.redirect(new URL("/dashboard", request.url));
   }
 
   return response;

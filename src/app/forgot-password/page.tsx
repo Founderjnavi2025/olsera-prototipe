@@ -40,7 +40,7 @@ export default function ForgotPasswordPage() {
       <section className="auth-card">
         <Link href="/" className="auth-brand">
           <span className="auth-brand-icon">O</span>
-          <span>oslera</span>
+          <span>pulsagratis</span>
         </Link>
 
         <div className="auth-heading">

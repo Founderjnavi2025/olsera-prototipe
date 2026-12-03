@@ -111,7 +111,7 @@ export default function PremiumPage() {
       <header className="premium-header">
         <a href="/" className="premium-brand">
           <span className="premium-brand-mark">O</span>
-          oslera<span>.</span>
+          pulsagratis<span>.</span>
         </a>
         <button className="premium-back" onClick={() => router.push("/")}>
           ← Back to Learning Space
@@ -123,7 +123,7 @@ export default function PremiumPage() {
           <div className="eyebrow">YOUR LEARNING MEMBERSHIP</div>
           <h1>Make every study session count.</h1>
           <p>
-            Explore membership options and keep your medical learning journey
+            Explore digital products and grow your distributor business
             moving forward.
           </p>
         </section>
@@ -234,7 +234,7 @@ export default function PremiumPage() {
         </section>
 
         <footer className="premium-footer">
-          Oslera · Learning Space
+          PulsaGratis · Learning Space
         </footer>
       </div>
     </main>

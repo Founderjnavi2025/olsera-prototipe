@@ -54,13 +54,13 @@ export default function ResetPasswordPage() {
       <section className="auth-card">
         <Link href="/" className="auth-brand">
           <span className="auth-brand-icon">O</span>
-          <span>oslera</span>
+          <span>pulsagratis</span>
         </Link>
 
         <div className="auth-heading">
           <p className="auth-eyebrow">NEW PASSWORD</p>
           <h1>Buat password baru</h1>
-          <p>Gunakan password baru yang aman untuk akun Oslera kamu.</p>
+          <p>Gunakan password baru yang aman untuk akun PulsaGratis kamu.</p>
         </div>
 
         <form onSubmit={handleSubmit} className="auth-form">

@@ -43,7 +43,7 @@ export default function LoginPage() {
       <section className="auth-card">
         <Link href="/" className="auth-brand">
           <span className="auth-brand-icon">O</span>
-          <span>oslera</span>
+          <span>pulsagratis</span>
         </Link>
 
         <div className="auth-heading">
@@ -93,7 +93,7 @@ export default function LoginPage() {
         </div>
 
         <p className="auth-copyright">
-          © 2026 Oslera. All rights reserved.
+          © 2026 PulsaGratis. All rights reserved.
         </p>
       </section>
     </main>

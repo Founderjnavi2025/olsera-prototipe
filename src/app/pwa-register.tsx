@@ -9,7 +9,7 @@ export default function PWARegister() {
     navigator.serviceWorker
       .register("/sw.js")
       .catch((error) => {
-        console.error("Oslera service worker registration failed:", error);
+        console.error("PulsaGratis service worker registration failed:", error);
       });
   }, []);
 

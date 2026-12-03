@@ -163,11 +163,11 @@ export default function PracticePage() {
   }
 
   return (
-    <main className="oslera-shell">
+    <main className="pulsagratis-shell">
       <aside className="sidebar">
         <a href="/" className="brand">
           <span className="brand-mark">O</span>
-          <span>oslera<span className="brand-dot">.</span></span>
+          <span>pulsagratis<span className="brand-dot">.</span></span>
         </a>
 
         <div className="side-label">LEARNING SPACE</div>
@@ -207,7 +207,7 @@ export default function PracticePage() {
           <div className="profile">
             <div className="avatar">O</div>
             <div className="profile-info">
-              <strong>Oslera Student</strong>
+              <strong>PulsaGratis Student</strong>
               <span>Learning Space</span>
             </div>
             <span className="profile-menu">•••</span>

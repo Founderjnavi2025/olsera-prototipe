@@ -129,13 +129,13 @@ export default function ProfilePage() {
       <section className="auth-card profile-card">
         <Link href="/" className="auth-brand">
           <span className="auth-brand-icon">O</span>
-          <span>oslera</span>
+          <span>pulsagratis</span>
         </Link>
 
         <div className="profile-hero">
           <div className="profile-avatar-large">{initials}</div>
           <div>
-            <h1>{profile.full_name || "Mahasiswa Oslera"}</h1>
+            <h1>{profile.full_name || "Mahasiswa PulsaGratis"}</h1>
             <p>{email}</p>
           </div>
         </div>

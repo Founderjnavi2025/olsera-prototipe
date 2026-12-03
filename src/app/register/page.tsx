@@ -97,12 +97,12 @@ export default function RegisterPage() {
       <section className="auth-card">
         <Link href="/" className="auth-brand">
           <span className="auth-brand-icon">O</span>
-          <span>oslera</span>
+          <span>pulsagratis</span>
         </Link>
 
         <div className="auth-heading">
-          <p className="auth-eyebrow">YOUR MEDICAL LEARNING SPACE</p>
-          <h1>Buat akun Oslera</h1>
+          <p className="auth-eyebrow">AGEN PULSA & PRODUK DIGITAL</p>
+          <h1>Buat akun PulsaGratis</h1>
           <p>Buat akun untuk mulai belajar dan persiapkan ujian kompetensi.</p>
         </div>
 
@@ -197,7 +197,7 @@ export default function RegisterPage() {
             <span>
               Dengan mendaftar, kamu menyetujui{" "}
               <Link href="/terms">Syarat & Ketentuan</Link> dan{" "}
-              <Link href="/privacy">Kebijakan Privasi</Link> Oslera.
+              <Link href="/privacy">Kebijakan Privasi</Link> PulsaGratis.
             </span>
           </label>
 
@@ -216,7 +216,7 @@ export default function RegisterPage() {
         </div>
 
         <p className="auth-copyright">
-          © 2026 Oslera. All rights reserved.
+          © 2026 PulsaGratis. All rights reserved.
         </p>
       </section>
     </main>
