@@ -266,7 +266,7 @@ export default function DashboardPage() {
   return (
     <main className="agent-dashboard">
       <header className="agent-header">
-        <a href="/" className="brand">
+        <a href="/dashboard" className="brand">
           <span className="brand-icon">P</span>
           <span>PULSAGRATIS<small>AGENT CENTER</small></span>
         </a>
