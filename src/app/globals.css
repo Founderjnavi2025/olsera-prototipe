@@ -1033,3 +1033,386 @@ a {
 .pay-order-button:disabled {
   opacity: .5;
 }
+
+/* =====================================
+   PULSAGRATIS AUTH PAGE
+===================================== */
+
+.auth-page {
+  min-height: 100vh;
+  padding: 28px 18px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 10% 10%, #d9eee3 0, transparent 35%),
+    radial-gradient(circle at 90% 90%, #e1f1e8 0, transparent 35%),
+    #f5f8f6;
+}
+
+.auth-card {
+  width: min(100%, 440px);
+  padding: 38px;
+  border: 1px solid #e7eee9;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 24px 70px #153d2912;
+}
+
+.auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--green-dark);
+  font-size: 20px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.auth-brand-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: var(--green);
+  color: white;
+  font-size: 21px;
+  font-weight: 900;
+}
+
+.auth-heading {
+  margin: 34px 0 26px;
+}
+
+.auth-eyebrow {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.auth-heading h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(25px, 6vw, 31px);
+  letter-spacing: -1px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.auth-form input {
+  width: 100%;
+  min-height: 49px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  outline: none;
+  background: #fcfdfc;
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.auth-form input:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px #126b5015;
+}
+
+.auth-forgot {
+  margin-top: -5px;
+  text-align: right;
+  font-size: 12px;
+}
+
+.auth-forgot a,
+.auth-footer a {
+  color: var(--green);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.auth-message {
+  padding: 12px 14px;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.auth-error {
+  background: #fff0ed;
+  color: #a43f32;
+}
+
+.auth-submit {
+  width: 100%;
+  min-height: 50px;
+  margin-top: 5px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--green);
+  color: white;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: background .2s, transform .2s;
+}
+
+.auth-submit:hover {
+  background: var(--green-dark);
+  transform: translateY(-1px);
+}
+
+.auth-submit:disabled {
+  opacity: .6;
+  cursor: wait;
+  transform: none;
+}
+
+.auth-footer {
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.auth-copyright {
+  margin: 25px 0 0;
+  color: #9aa59e;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* =====================================
+   PULSAGRATIS AGENT DASHBOARD
+===================================== */
+
+.agent-dashboard {
+  min-height: 100vh;
+  padding: 0 20px 30px;
+  background: var(--background);
+}
+
+.agent-header {
+  max-width: 1100px;
+  min-height: 76px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.agent-header .brand {
+  margin: 0;
+  text-decoration: none;
+}
+
+.agent-account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.agent-account button {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--green-dark);
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.agent-account button:hover {
+  border-color: var(--green);
+}
+
+.dashboard-loading {
+  min-height: 70vh;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.dashboard-welcome {
+  max-width: 1100px;
+  margin: 35px auto 24px;
+  padding: 28px;
+  border-radius: 17px;
+  background: linear-gradient(120deg, #e5f3ea, #f4faf6);
+}
+
+.dashboard-welcome h1 {
+  margin: 9px 0;
+  color: var(--green-dark);
+  font-size: clamp(23px, 5vw, 31px);
+  letter-spacing: -1px;
+}
+
+.dashboard-welcome p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.agent-stats {
+  max-width: 1100px;
+  margin: 0 auto 25px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.agent-stats > div {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: white;
+}
+
+.agent-stats strong {
+  display: block;
+  margin-top: 8px;
+  color: var(--green-dark);
+  font-size: 25px;
+}
+
+.agent-stats span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.agent-actions,
+.agent-orders {
+  max-width: 1100px;
+  margin: 0 auto 22px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: white;
+}
+
+.agent-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.agent-actions h2,
+.orders-heading h2 {
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-size: 20px;
+  letter-spacing: -.5px;
+}
+
+.agent-action-icon {
+  width: 54px;
+  height: 54px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: var(--green-light);
+  font-size: 25px;
+}
+
+.orders-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.empty-orders {
+  padding: 35px 15px;
+  border: 1px dashed #dce7df;
+  border-radius: 11px;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.agent-footer {
+  max-width: 1100px;
+  margin: 30px auto 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+  color: #929d96;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .auth-card {
+    padding: 27px 22px;
+  }
+
+  .agent-dashboard {
+    padding: 0 13px 22px;
+  }
+
+  .agent-header {
+    min-height: 65px;
+  }
+
+  .agent-account {
+    gap: 7px;
+    font-size: 10px;
+  }
+
+  .agent-account button {
+    padding: 8px 10px;
+  }
+
+  .dashboard-welcome {
+    margin-top: 22px;
+    padding: 22px 18px;
+  }
+
+  .agent-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .agent-stats > div {
+    padding: 15px;
+  }
+
+  .agent-stats strong {
+    font-size: 21px;
+  }
+
+  .agent-actions,
+  .agent-orders {
+    padding: 17px;
+  }
+
+  .agent-actions h2,
+  .orders-heading h2 {
+    font-size: 17px;
+  }
+
+  .orders-heading {
+    align-items: flex-start;
+  }
+}

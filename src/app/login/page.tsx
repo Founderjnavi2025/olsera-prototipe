@@ -42,7 +42,7 @@ export default function LoginPage() {
     <main className="auth-page">
       <section className="auth-card">
         <Link href="/" className="auth-brand">
-          <span className="auth-brand-icon">O</span>
+          <span className="auth-brand-icon">P</span>
           <span>pulsagratis</span>
         </Link>
 
